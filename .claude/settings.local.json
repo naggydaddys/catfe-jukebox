@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(find ~/Downloads ~/Desktop -maxdepth 2 \\\\\\( -name \"*.png\" -o -name \"*.webp\" \\\\\\) -newer /Users/rachelshields/Desktop/catfe-jukebox/public/cafe-bg.webp 2>/dev/null | head -10)",
+      "Read(//Users/rachelshields/Downloads/**)",
+      "Bash(python3)",
+      "Bash(pip3 install *)",
+      "Bash(cp /Users/rachelshields/Downloads/soju.png /Users/rachelshields/Desktop/catfe-jukebox/public/cats/soju.png)",
+      "Bash(cp /Users/rachelshields/Downloads/tofu.png /Users/rachelshields/Desktop/catfe-jukebox/public/cats/tofu.png)",
+      "Bash(python3 -)",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}

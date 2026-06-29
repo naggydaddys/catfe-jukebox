@@ -1,0 +1,73 @@
+import type { Track } from '../types';
+
+const ISO = '2024-01-01T00:00:00.000Z';
+
+export const DEFAULT_TRACKS: Track[] = [
+  {
+    id: 'default-welcome-to-the-catfe',
+    source: 'default',
+    title: 'Welcome to the Catfé',
+    artist: 'naggydaddys',
+    album: 'Catfé Jukebox',
+    duration: 103,
+    genre: 'Lo-Fi',
+    defaultAudioUrl: '/audio/default-tracks/welcome_to_the_catfe.mp3',
+    defaultArtworkUrl: '/artwork/default-tracks/welcome_to_the_catfe.png',
+    createdAt: ISO,
+    updatedAt: ISO,
+  },
+  {
+    id: 'default-cat-nap',
+    source: 'default',
+    title: 'Cat Nap',
+    artist: 'naggydaddys',
+    album: 'Catfé Jukebox',
+    duration: 143,
+    genre: 'Lo-Fi',
+    defaultAudioUrl: '/audio/default-tracks/cat_nap.mp3',
+    defaultArtworkUrl: '/artwork/default-tracks/cat_nap.png',
+    createdAt: ISO,
+    updatedAt: ISO,
+  },
+  {
+    id: 'default-toebean-tango',
+    source: 'default',
+    title: 'Toe bean Tango',
+    artist: 'naggydaddys',
+    album: 'Catfé Jukebox',
+    duration: 126,
+    genre: 'Jazz',
+    defaultAudioUrl: '/audio/default-tracks/toe_bean_tango.mp3',
+    defaultArtworkUrl: '/artwork/default-tracks/toe_bean_tango.png',
+    createdAt: ISO,
+    updatedAt: ISO,
+  },
+  {
+    id: 'default-bubbie-bossa-nova',
+    source: 'default',
+    title: 'Bubbie Bossa Nova',
+    artist: 'naggydaddys',
+    album: 'Catfé Jukebox',
+    duration: 105,
+    genre: 'Ambient',
+    defaultAudioUrl: '/audio/default-tracks/bubbie_bossa_nova.mp3',
+    defaultArtworkUrl: '/artwork/default-tracks/bubbie_bossa_nova.png',
+    createdAt: ISO,
+    updatedAt: ISO,
+  },
+  {
+    id: 'default-settle-in',
+    source: 'default',
+    title: 'Settle In',
+    artist: 'naggydaddys',
+    album: 'Catfé Jukebox',
+    duration: 131,
+    genre: 'Bossa Nova',
+    defaultAudioUrl: '/audio/default-tracks/settle_in.mp3',
+    defaultArtworkUrl: '/artwork/default-tracks/settle_in.png',
+    createdAt: ISO,
+    updatedAt: ISO,
+  },
+];
+
+export const DEFAULT_PLAYLIST_ID = 'playlist-catfe-favorites';

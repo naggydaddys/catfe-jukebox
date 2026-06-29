@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catfé Jukebox — Offline</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        background: #120c0b;
+        color: #f0d9c8;
+        font-family: 'Press Start 2P', 'Courier New', monospace;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        text-align: center;
+        padding: 2rem;
+      }
+      .container { max-width: 480px; }
+      .cat { font-size: 5rem; margin-bottom: 2rem; }
+      h1 { font-size: 1rem; color: #c9941a; margin-bottom: 1.5rem; line-height: 1.8; }
+      p { font-size: 0.65rem; color: #a8896e; line-height: 2; margin-bottom: 1rem; }
+      .retry {
+        display: inline-block;
+        margin-top: 2rem;
+        padding: 0.75rem 1.5rem;
+        background: #c9941a;
+        color: #120c0b;
+        border: none;
+        font-family: inherit;
+        font-size: 0.65rem;
+        cursor: pointer;
+        text-decoration: none;
+      }
+      .retry:hover { background: #e8c870; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="cat">😺</div>
+      <h1>You're offline</h1>
+      <p>The catfé is closed for now...</p>
+      <p>Once you've visited before, default tracks and your uploaded library will work offline.</p>
+      <a href="/" class="retry" onclick="window.location.reload()">Try again</a>
+    </div>
+  </body>
+</html>
